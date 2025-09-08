@@ -112,14 +112,14 @@ Based on comprehensive testing across multiple domain security detection systems
 
 Following the **Tranco ranking system** methodology to ensure balanced and representative testing:
 
-- **Legitimate Domains**: 400 domains across 4 tiers (A, B, C, D)
-  - **Tier A**: 100 top-ranking domains (1-10K rankings) - Major websites like Google, Facebook
-  - **Tier B**: 100 mid-tier domains (10K-500K rankings) - Popular but less trafficked sites  
-  - **Tier C**: 100 lower-tier domains (500K-1M rankings) - Smaller legitimate businesses
-  - **Tier D**: 100 custom tier domains - Hand-selected legitimate smaller-scale services
-- **Malicious Domains**: 139 known malicious domains
-  - **Well-known malicious**: 39 established phishing sites confirmed by major security vendors
-  - **Niche malicious**: 100 lesser-known websites targeting smaller markets
+- **Legitimate Domains**: 324 domains across 4 tiers (A, B, C, D)
+  - **Tier A**: 99 top-ranking domains (1-10K rankings) - Major websites like Google, Facebook
+  - **Tier B**: 98 mid-tier domains (10K-500K rankings) - Popular but less trafficked sites  
+  - **Tier C**: 97 lower-tier domains (500K-1M rankings) - Smaller legitimate businesses
+  - **Tier D**: 30 custom tier domains - Hand-selected legitimate smaller-scale services
+- **Malicious Domains**:  known malicious domains
+  - **Well-known malicious**: 38 established phishing sites confirmed by major security vendors
+  - **Niche malicious**: 20 lesser-known websites targeting smaller markets
 
 > **Distribution**: 84.8% legitimate, 15.2% malicious - designed to provide sufficient malicious examples while reflecting typical user exposure patterns.
 
