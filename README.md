@@ -129,10 +129,10 @@ Based on rigorous testing using True Positives (TP), True Negatives (TN), False 
 
 | System | Accuracy | Precision | Recall | Specificity | F1-Score | Key Characteristics |
 |--------|----------|-----------|--------|-------------|----------|-------------------|
-| **Scamy.io** | **94.8%** | 75.0% | **98.3%** | 94.1% | **85.1%** | Aggressive detection, minimal missed threats |
-| **VirusTotal** | **94.8%** | **95.2%** | 69.0% | **99.4%** | 80.0% | Balanced approach, high precision |
+| **Scamy.io** | **95.0%** | 76.0% | **98.3%** | 94.4% | **85.7%** | Aggressive detection, minimal missed threats |
+| **VirusTotal** | **94.5%** | **95.1%** | 67.2% | **99.4%** | 78.8% | Balanced approach, high precision |
 | **Google Safe Browsing** | 85.3% | **100.0%** | 3.4% | **100.0%** | 6.7% | Ultra-conservative, minimal false positives |
-| **ScamAdviser** | N/A* | N/A* | 78.1% | N/A* | N/A* | Good malicious detection, limited testing |
+| **ScamAdviser** | N/A* | N/A* | 77.6% | N/A* | N/A* | Good malicious detection, limited testing |
 
 *\*ScamAdviser testing limited to malicious domains due to API restrictions*
 
@@ -144,12 +144,12 @@ Each system represents a different approach to the fundamental security trade-of
 
 **🛡️ Scamy.io - Maximum Protection Approach**
 - **Strength**: Catches 98.3% of malicious domains (only missed 1 out of 58)
-- **Trade-off**: 5.9% false positive rate (flagged 18 legitimate sites)
+- **Trade-off**: 5.6% false positive rate (flagged 18 legitimate sites)
 - **Philosophy**: "Better safe than sorry" - prioritizes catching threats over user convenience
 
 **⚖️ VirusTotal - Balanced Consensus**
-- **Strength**: High precision (95.2%) with broad engine coverage
-- **Trade-off**: Missed 31% of malicious domains (18 out of 58)
+- **Strength**: High precision (95.0%) with broad engine coverage
+- **Trade-off**: Missed 32.8% of malicious domains (19 out of 58)
 - **Philosophy**: Consensus-driven detection across 90+ engines
 
 **🚫 Google Safe Browsing - Ultra-Conservative**
@@ -161,14 +161,14 @@ Each system represents a different approach to the fundamental security trade-of
 
 **Malicious Domain Detection Performance:**
 - **Scamy.io**: 57/58 detected (98.3% success rate)
-- **VirusTotal**: 40/58 detected (69.0% success rate) 
+- **VirusTotal**: 39/58 detected (67.2% success rate) 
 - **Google Safe Browsing**: 2/58 detected (3.4% success rate)
-- **ScamAdviser**: 45/58 detected (78.1% success rate)
+- **ScamAdviser**: 45/58 detected (77.6% success rate)
 
 **Legitimate Domain Handling:**
-- **Google Safe Browsing**: 280/280 correct (100% - zero false positives)
-- **VirusTotal**: 277/280 correct (98.9% - 3 false positives)
-- **Scamy.io**: 262/280 correct (93.4% - 18 false positives)
+- **Google Safe Browsing**:  324/324 correct (100% - zero false positives)
+- **VirusTotal**: 322/324 correct (99.4% - 2 false positives)
+- **Scamy.io**: 306/324 correct (94.4% - 18 false positives)
 
 ### Tier-Based Performance Patterns
 
